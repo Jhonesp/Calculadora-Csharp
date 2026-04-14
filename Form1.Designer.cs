@@ -166,6 +166,7 @@
             button13.TabIndex = 17;
             button13.Text = "-";
             button13.UseVisualStyleBackColor = true;
+            button13.Click += button13_Click;
             // 
             // button15
             // 
