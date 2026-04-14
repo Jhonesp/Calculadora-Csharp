@@ -111,5 +111,19 @@ namespace Calculadora
                 txtDisplay.Text = "0";
             }
         }
+
+        private void button14_Click(object sender, EventArgs e)
+        {
+            valor1 = Convert.ToDouble(txtDisplay.Text);
+            operacion = "/";
+            txtDisplay.Clear();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            valor1 = Convert.ToDouble(txtDisplay.Text);
+            operacion = "*";
+            txtDisplay.Clear();
+        }
     }
 }

@@ -221,6 +221,7 @@
             button10.TabIndex = 19;
             button10.Text = "*";
             button10.UseVisualStyleBackColor = true;
+            button10.Click += button10_Click;
             // 
             // button14
             // 
@@ -231,6 +232,7 @@
             button14.TabIndex = 18;
             button14.Text = "/";
             button14.UseVisualStyleBackColor = true;
+            button14.Click += button14_Click;
             // 
             // Form1
             // 
